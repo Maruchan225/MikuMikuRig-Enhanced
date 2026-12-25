@@ -1,8 +1,8 @@
 # Changelog
 
-## 5.3.0 · 2026-12-24 · Unreleased
+## 5.3.0 · 2026-12-24
 
-Maruchan225 adapted the local 5.1.1 port to [XiaoFFGel's 5.2.6 package](https://github.com/XiaoFFGel/MikuMikuRig/tree/0958aa1987a29b709a12e2c0e20a22490f231b46). The Blender 5.3 addon lives in `MikuMikuRig/`. Earlier versions remain available in their original locations.
+Maruchan225 adapted the local 5.1.1 port to [XiaoFFGel's 5.2.6 package](https://github.com/XiaoFFGel/MikuMikuRig/tree/0958aa1987a29b709a12e2c0e20a22490f231b46). The Blender 5.3 addon lives in `MikuMikuRig/`. Earlier versions are available in the [repository history](https://github.com/Maruchan225/MikuMikuRig-Enhanced/tree/c9584cbda2e3042c36d4013e8c596483733d980a).
 
 - Load the bundled metarig relative to the installed addon and validate bone mappings before generation.
 - Preserve the UMA 2.8.2 control layout while keeping the new Rigify limb options for standalone rigs.
