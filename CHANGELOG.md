@@ -8,7 +8,7 @@ Maruchan225 adapted the local 5.1.1 port to [XiaoFFGel's 5.2.6 package](https://
 - Preserve the UMA 2.8.2 control layout while keeping the new Rigify limb options for standalone rigs.
 - Keep the assigned action slot when moving baked VMD animation to NLA.
 
-Tested on Blender 5.3.0 with Rigify, UMA 2.8.2 and a local Blender 5.3 port of MMD Tools 4.5.15.
+Tested on Blender 5.3.0 with Rigify, UMA 2.8.2 and [MMD Tools Enhanced 4.5.15](https://github.com/Maruchan225/Blender-MMD-Tools-Enhanced#installation).
 
 ## Attribution
 

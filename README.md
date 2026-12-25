@@ -14,7 +14,7 @@ Unofficial fork of [MikuMikuRig](https://github.com/XiaoFFGel/MikuMikuRig) by [X
 2. Install that ZIP via **Preferences → Add-ons → Install from Disk**.
 3. Enable MikuMikuRig and [Rigify](https://docs.blender.org/manual/en/5.3/addons/rigify/index.html).
 
-For VMD imports, install a Blender 5.3 build of [MMD Tools](https://github.com/MMD-Blender/blender_mmd_tools).
+For VMD imports, install [MMD Tools Enhanced 4.5.15](https://github.com/Maruchan225/Blender-MMD-Tools-Enhanced#installation).
 
 ## Credits
 
