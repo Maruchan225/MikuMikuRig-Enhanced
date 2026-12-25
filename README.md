@@ -20,4 +20,6 @@ For VMD imports, install [MMD Tools Enhanced 4.5.15](https://github.com/Maruchan
 
 Original addon by XiaoFFGel. Fork maintained by [Maruchan225](https://github.com/Maruchan225).
 
+Development assisted by OpenAI Codex.
+
 [Original documentation](https://github.com/XiaoFFGel/MikuMikuRig#readme) | [Changelog](CHANGELOG.md) | [License](LICENSE)
